@@ -25,8 +25,31 @@ test_retrieval (test_labs_muse.TestMuseLabs.test_retrieval) ... ok
 test_task_invalid_title (test_labs_muse.TestMuseLabs.test_task_invalid_title) ... ok
 test_task_not_found (test_labs_muse.TestMuseLabs.test_task_not_found) ... ok
 test_task_persistence (test_labs_muse.TestMuseLabs.test_task_persistence) ... ok
+test_collision (test_workflow_labs.TestPersistence.test_collision) ... ok
+test_duplicate_after_reopen (test_workflow_labs.TestPersistence.test_duplicate_after_reopen) ... ok
+test_illegal_transition (test_workflow_labs.TestPersistence.test_illegal_transition) ... ok
+test_invalid_body (test_workflow_labs.TestPersistence.test_invalid_body) ... ok
+test_invalid_id (test_workflow_labs.TestPersistence.test_invalid_id) ... ok
+test_missing (test_workflow_labs.TestPersistence.test_missing) ... ok
+test_retry (test_workflow_labs.TestPersistence.test_retry) ... ok
+test_review (test_workflow_labs.TestPersistence.test_review) ... ok
+test_stale_version (test_workflow_labs.TestPersistence.test_stale_version) ... ok
+test_survives_reopen (test_workflow_labs.TestPersistence.test_survives_reopen) ... ok
+test_empty_metrics (test_workflow_labs.TestQuality.test_empty_metrics) ... ok
+test_five_rows (test_workflow_labs.TestQuality.test_five_rows) ... ok
+test_invalid_lengths (test_workflow_labs.TestQuality.test_invalid_lengths) ... ok
+test_invalid_price (test_workflow_labs.TestQuality.test_invalid_price) ... ok
+test_invalid_schema (test_workflow_labs.TestQuality.test_invalid_schema) ... ok
+test_metrics (test_workflow_labs.TestQuality.test_metrics) ... ok
+test_multiple_reasons (test_workflow_labs.TestQuality.test_multiple_reasons) ... ok
+test_dispatch (test_workflow_labs.TestReadBoundaries.test_dispatch) ... ok
+test_dispatch_denial (test_workflow_labs.TestReadBoundaries.test_dispatch_denial) ... ok
+test_filter_before_retrieval (test_workflow_labs.TestReadBoundaries.test_filter_before_retrieval) ... ok
+test_invalid_args (test_workflow_labs.TestReadBoundaries.test_invalid_args) ... ok
+test_no_access (test_workflow_labs.TestReadBoundaries.test_no_access) ... ok
+test_unknown_tool (test_workflow_labs.TestReadBoundaries.test_unknown_tool) ... ok
 
 ----------------------------------------------------------------------
-Ran 27 tests in 0.002s
+Ran 50 tests in 0.012s
 
 OK
