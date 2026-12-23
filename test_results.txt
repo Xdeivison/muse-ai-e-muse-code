@@ -1,3 +1,22 @@
+test_authorized_resource (test_advanced_labs.TestAdvancedLabs.test_authorized_resource) ... ok
+test_bad_category (test_advanced_labs.TestAdvancedLabs.test_bad_category) ... ok
+test_binding_approval (test_advanced_labs.TestAdvancedLabs.test_binding_approval) ... ok
+test_boolean_as_string (test_advanced_labs.TestAdvancedLabs.test_boolean_as_string) ... ok
+test_collision (test_advanced_labs.TestAdvancedLabs.test_collision) ... ok
+test_denied_resource (test_advanced_labs.TestAdvancedLabs.test_denied_resource) ... ok
+test_duplicate_event (test_advanced_labs.TestAdvancedLabs.test_duplicate_event) ... ok
+test_human_review (test_advanced_labs.TestAdvancedLabs.test_human_review) ... ok
+test_invalid_price (test_advanced_labs.TestAdvancedLabs.test_invalid_price) ... ok
+test_invalid_transition (test_advanced_labs.TestAdvancedLabs.test_invalid_transition) ... ok
+test_malformed_json (test_advanced_labs.TestAdvancedLabs.test_malformed_json) ... ok
+test_missing_field (test_advanced_labs.TestAdvancedLabs.test_missing_field) ... ok
+test_missing_id (test_advanced_labs.TestAdvancedLabs.test_missing_id) ... ok
+test_rates (test_advanced_labs.TestAdvancedLabs.test_rates) ... ok
+test_rates_empty (test_advanced_labs.TestAdvancedLabs.test_rates_empty) ... ok
+test_rates_invalid (test_advanced_labs.TestAdvancedLabs.test_rates_invalid) ... ok
+test_retry_policy (test_advanced_labs.TestAdvancedLabs.test_retry_policy) ... ok
+test_total (test_advanced_labs.TestAdvancedLabs.test_total) ... ok
+test_valid_classification (test_advanced_labs.TestAdvancedLabs.test_valid_classification) ... ok
 test_bad_header (test_labs_muse.TestMuseLabs.test_bad_header) ... ok
 test_evaluation (test_labs_muse.TestMuseLabs.test_evaluation) ... ok
 test_orders (test_labs_muse.TestMuseLabs.test_orders) ... ok
@@ -8,6 +27,6 @@ test_task_not_found (test_labs_muse.TestMuseLabs.test_task_not_found) ... ok
 test_task_persistence (test_labs_muse.TestMuseLabs.test_task_persistence) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.002s
+Ran 27 tests in 0.002s
 
 OK
