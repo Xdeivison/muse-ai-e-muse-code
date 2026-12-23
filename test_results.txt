@@ -1,0 +1,13 @@
+test_bad_header (test_labs_muse.TestMuseLabs.test_bad_header) ... ok
+test_evaluation (test_labs_muse.TestMuseLabs.test_evaluation) ... ok
+test_orders (test_labs_muse.TestMuseLabs.test_orders) ... ok
+test_permissions (test_labs_muse.TestMuseLabs.test_permissions) ... ok
+test_retrieval (test_labs_muse.TestMuseLabs.test_retrieval) ... ok
+test_task_invalid_title (test_labs_muse.TestMuseLabs.test_task_invalid_title) ... ok
+test_task_not_found (test_labs_muse.TestMuseLabs.test_task_not_found) ... ok
+test_task_persistence (test_labs_muse.TestMuseLabs.test_task_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
