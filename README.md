@@ -1,6 +1,6 @@
 # A Bíblia do Muse AI e Muse Code — materiais complementares
 
-Materiais educacionais de Deivison Viana Andrade. Edição de desenvolvimento 0.4 — dezembro de 2026. Projeto independente, sem afiliação oficial com a Meta.
+Materiais educacionais de Deivison Viana Andrade. Edição de desenvolvimento 0.5 — dezembro de 2026. Projeto independente, sem afiliação oficial com a Meta.
 
 ## Laboratórios e documentos
 
@@ -9,12 +9,12 @@ Materiais educacionais de Deivison Viana Andrade. Edição de desenvolvimento 0.
 - `advanced_labs.py`: validação JSON, fila de eventos, autorização, política ilustrativa de falhas, cálculo decimal, aprovação vinculada a conteúdo e métricas.
 - `test_advanced_labs.py`: dezenove testes locais adicionais.
 - `PROMPTS.md` e `PROMPTS_EXPANDIDOS.md`: orientações por nível.
-- `test_results.txt`: resultados locais da versão 0.4.
+- `test_results.txt`: resultados locais da versão 0.5.
 - `meta_api_example.py`: cliente opcional da API direta, não executado em endpoint real nesta edição.
 
 ## Execução local
 
-Python 3.10 ou superior. Os 50 testes locais utilizam somente a biblioteca padrão e dados sintéticos:
+Python 3.10 ou superior. Os 90 testes locais utilizam somente a biblioteca padrão e dados sintéticos:
 
 ```bash
 python -m unittest discover -v
@@ -34,4 +34,19 @@ A execução de serviços externos (Muse pessoal, Muse Code, Foundry, conectores
 - `test_workflow_labs.py`: 23 testes adicionais, sem rede.
 - `PROMPTS_V04.md`: novas orientações de Muse Network, espaços, mídia, regras de projeto e operação.
 
-Execute a suíte inteira com `python -m unittest discover -v` (50 testes na execução registrada). Todos os casos usam dados sintéticos. Papéis simulados e SQLite local não substituem autenticação, autorização, filas e segurança de produção.
+Execute a suíte inteira com `python -m unittest discover -v` (90 testes na execução registrada). Todos os casos usam dados sintéticos. Papéis simulados e SQLite local não substituem autenticação, autorização, filas e segurança de produção.
+
+## Extensão da versão 0.5
+
+- `production_labs.py`: agregação de materiais; central de propostas em memória
+  com deduplicação, digest de revisão e versionamento; seleção de política
+  publicada vigente por organização; reconciliação de CSV; orçamento didático de
+  janela fixa; plano de novas tentativas; percentis e registros mínimos de auditoria.
+- `test_production_labs.py`: 40 testes adicionais, totalizando 90 testes unitários locais.
+- `PROMPTS_V05.md`: orientações para os projetos P29 a P44.
+- `test_results.txt`: registro da execução local da suíte completa.
+
+Execute `python -m unittest discover -v` nesta pasta. Todos os casos usam dados
+sintéticos e biblioteca padrão. A central de propostas não envia comunicações.
+O orçamento de janela fixa não representa o algoritmo de limites da Meta.
+Identidades e papéis são simulados; não são autenticação ou autorização de produção.
