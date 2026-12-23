@@ -25,6 +25,46 @@ test_retrieval (test_labs_muse.TestMuseLabs.test_retrieval) ... ok
 test_task_invalid_title (test_labs_muse.TestMuseLabs.test_task_invalid_title) ... ok
 test_task_not_found (test_labs_muse.TestMuseLabs.test_task_not_found) ... ok
 test_task_persistence (test_labs_muse.TestMuseLabs.test_task_persistence) ... ok
+test_backoff (test_production_labs.BudgetTests.test_backoff) ... ok
+test_bad_reservation (test_production_labs.BudgetTests.test_bad_reservation) ... ok
+test_negative_wait (test_production_labs.BudgetTests.test_negative_wait) ... ok
+test_past_window (test_production_labs.BudgetTests.test_past_window) ... ok
+test_request_budget (test_production_labs.BudgetTests.test_request_budget) ... ok
+test_reset (test_production_labs.BudgetTests.test_reset) ... ok
+test_retry_after (test_production_labs.BudgetTests.test_retry_after) ... ok
+test_stop (test_production_labs.BudgetTests.test_stop) ... ok
+test_token_budget (test_production_labs.BudgetTests.test_token_budget) ... ok
+test_bad_categories (test_production_labs.MaterialsTests.test_bad_categories) ... ok
+test_invalid_quantity (test_production_labs.MaterialsTests.test_invalid_quantity) ... ok
+test_preserves_case (test_production_labs.MaterialsTests.test_preserves_case) ... ok
+test_sum_and_sort (test_production_labs.MaterialsTests.test_sum_and_sort) ... ok
+test_trim (test_production_labs.MaterialsTests.test_trim) ... ok
+test_zero (test_production_labs.MaterialsTests.test_zero) ... ok
+test_bad_interval (test_production_labs.PolicyTests.test_bad_interval) ... ok
+test_boundary (test_production_labs.PolicyTests.test_boundary) ... ok
+test_conflict (test_production_labs.PolicyTests.test_conflict) ... ok
+test_draft_ignored (test_production_labs.PolicyTests.test_draft_ignored) ... ok
+test_historical (test_production_labs.PolicyTests.test_historical) ... ok
+test_no_cross_tenant (test_production_labs.PolicyTests.test_no_cross_tenant) ... ok
+test_approval_role (test_production_labs.QuoteTests.test_approval_role) ... ok
+test_approval_then_revise (test_production_labs.QuoteTests.test_approval_then_revise) ... ok
+test_conflicting_request (test_production_labs.QuoteTests.test_conflicting_request) ... ok
+test_dedup (test_production_labs.QuoteTests.test_dedup) ... ok
+test_quantity_required (test_production_labs.QuoteTests.test_quantity_required) ... ok
+test_retry_after_revision (test_production_labs.QuoteTests.test_retry_after_revision) ... ok
+test_stale_revision (test_production_labs.QuoteTests.test_stale_revision) ... ok
+test_total (test_production_labs.QuoteTests.test_total) ... ok
+test_unknown_service (test_production_labs.QuoteTests.test_unknown_service) ... ok
+test_bad_money (test_production_labs.ReconciliationTests.test_bad_money) ... ok
+test_complete_case (test_production_labs.ReconciliationTests.test_complete_case) ... ok
+test_conflict (test_production_labs.ReconciliationTests.test_conflict) ... ok
+test_empty (test_production_labs.ReconciliationTests.test_empty) ... ok
+test_extra_cells (test_production_labs.ReconciliationTests.test_extra_cells) ... ok
+test_header (test_production_labs.ReconciliationTests.test_header) ... ok
+test_allowed_log (test_production_labs.ReportingTests.test_allowed_log) ... ok
+test_bad_latency (test_production_labs.ReportingTests.test_bad_latency) ... ok
+test_bad_log (test_production_labs.ReportingTests.test_bad_log) ... ok
+test_distribution (test_production_labs.ReportingTests.test_distribution) ... ok
 test_collision (test_workflow_labs.TestPersistence.test_collision) ... ok
 test_duplicate_after_reopen (test_workflow_labs.TestPersistence.test_duplicate_after_reopen) ... ok
 test_illegal_transition (test_workflow_labs.TestPersistence.test_illegal_transition) ... ok
@@ -50,6 +90,6 @@ test_no_access (test_workflow_labs.TestReadBoundaries.test_no_access) ... ok
 test_unknown_tool (test_workflow_labs.TestReadBoundaries.test_unknown_tool) ... ok
 
 ----------------------------------------------------------------------
-Ran 50 tests in 0.012s
+Ran 90 tests in 0.016s
 
 OK
